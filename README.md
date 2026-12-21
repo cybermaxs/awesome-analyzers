@@ -35,6 +35,7 @@ If you're using [Central Package Management](https://learn.microsoft.com/en-us/n
 * [SonarQube for Visual Studio](https://github.com/SonarSource/sonarlint-visualstudio) - A Visual Studio extension that provides on-the-fly feedback to developers on new bugs and quality issues injected into C# code.
   * [sonar-dotnet](https://github.com/SonarSource/sonar-dotnet) - the Sonar Roslyn analyzers which are powering SonarQube for IDE. They are also published as [SonarAnalyzer.CSharp](https://www.nuget.org/packages/SonarAnalyzer.CSharp/) NuGet package.
 * [Roslynator](https://github.com/JosefPihrt/Roslynator) - A collection of 500+ analyzers, refactorings and fixes for C#, powered by Roslyn.
+* [CodeCharter](https://codecharter.tools) - Roslyn-based architecture and code-quality checks for C# solutions: nearly 250 built-in rules plus your own, run as a .NET tool (`CodeCharter.Cli`), in CI and as an MCP server for coding agents. Commercial, with a free trial.
 * [ErrorProne.NET](https://github.com/SergeyTeplyakov/ErrorProne.NET) - ErrorProne.NET is a set of Roslyn-based analyzers that will help you to write correct code. The idea is similar to Google's error-prone but focusing on correctness (and, maybe, performance) of C# programs.
 * [Gu.Analyzers](https://github.com/GuOrg/Gu.Analyzers) - Roslyn analyzers and fixes.
 * [Meziantou.Analyzer](https://github.com/meziantou/Meziantou.Analyzer) - A Roslyn analyzer to enforce some good practices in C#.
