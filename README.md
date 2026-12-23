@@ -52,6 +52,7 @@ If you're using [Central Package Management](https://learn.microsoft.com/en-us/n
 * [AgodaAnalyzers](https://github.com/agoda-com/AgodaAnalyzers) - A set of opinionated Roslyn analyzers for C#.
 * [CSharp.Refactor](https://github.com/Thorium/csharp-refactor) - 120+ Roslyn analyzers and code fixes for functional, intent-revealing C#, plus a dotnet tool that applies them in bulk with build verification.
 * [HouseRules](https://github.com/Hanif6731/HouseRules) - A .NET coding standard enforced by the build: the SDK analyzers, Roslynator's wrapping rules, banned APIs and its own rules in three adoption levels, with a ratchet so existing code can adopt it.
+* [AgenticArchitect.Guardrails](https://www.nuget.org/packages/AgenticArchitect.Guardrails) - GUARD-0001 and GUARD-0002: build-time architecture guardrails for AI-written C# (service locator outside the composition root; ambient clock or randomness in Domain or Application).
 
 ### Security
 
