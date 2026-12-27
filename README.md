@@ -95,6 +95,7 @@ If you're using [Central Package Management](https://learn.microsoft.com/en-us/n
 * [DotNetAnalyzers.DocumentationAnalyzers](https://github.com/DotNetAnalyzers/DocumentationAnalyzers) - An implementation of .NET documentation rules using Roslyn analyzers and code fixes.
 * [IDisposableAnalyzers](https://github.com/DotNetAnalyzers/IDisposableAnalyzers) - Analyzers and fixes for IDisposable.
 * [SuccinctLinq.Analyzers](https://github.com/sveinungf/succinct-linq) - Analyzers that flag redundant and verbose LINQ expressions and suggest more concise equivalents.
+* [Collections.Analyzer](https://github.com/Backs/Collections.Analyzer) - Analyzers and code fixes for inefficient collection usage in C#: redundant conversions, list capacity, `HashSet`/`Dictionary` lookups and potential N+1 queries.
 
 ## Deprecated Analyzers
 
