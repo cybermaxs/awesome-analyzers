@@ -62,6 +62,7 @@ If you're using [Central Package Management](https://learn.microsoft.com/en-us/n
 ### ASP.NET Core and web
 
 * [AspNetCoreAnalyzers](https://www.nuget.org/packages/AspNetCoreAnalyzers) - Analyzers for Microsoft.AspNetCore.
+* [Routebase.AspNetCore](https://github.com/routebase-dev/routebase-aspnetcore) - Reports Minimal API endpoints and controller actions whose responses are missing from the OpenAPI document (`RBA0001`, `RBA0002`), with code fixes for `Produces`, `TypedResults` and `ProducesResponseType`. Part of a package that writes the OpenAPI document on every build.
 
 ### Async/multithreading
 
